@@ -1,70 +1,140 @@
-# Getting Started with Create React App
+# 🧮 Calculator App
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A modern, responsive calculator built with **React.js** — featuring a clean UI with smooth interactions and full arithmetic support.
 
-## Available Scripts
+[![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20App-6C63FF?style=for-the-badge)](https://calculator-app-ten.vercel.app/)
+[![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
+[![Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-000000?style=for-the-badge&logo=vercel)](https://vercel.com/)
 
-In the project directory, you can run:
+---
 
-### `npm start`
+## 🌐 Live Demo
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+👉 **[https://calculator-app-ten.vercel.app/](https://calculator-app-ten.vercel.app/)**
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+---
 
-### `npm test`
+## 📸 Preview
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+![Calculator App Preview](https://calculator-app-ten.vercel.app/preview.png)
 
-### `npm run build`
+> A sleek dark-themed calculator with colorful operator buttons and smooth user experience.
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+---
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+## ✨ Features
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+- ➕ Basic arithmetic — Addition, Subtraction, Multiplication, Division
+- 📐 Percentage calculation (`%`)
+- ➕➖ Positive/Negative toggle (`±`)
+- 🔄 Clear/Reset functionality (`C`)
+- 📱 Fully responsive design
+- 🎨 Modern dark UI with vibrant button colors
+- ⚡ Fast and lightweight — no unnecessary dependencies
 
-### `npm run eject`
+---
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+## 🛠️ Built With
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+| Technology | Purpose |
+|------------|---------|
+| [React.js](https://reactjs.org/) | Frontend framework |
+| JavaScript (ES6+) | Logic & interactivity |
+| CSS3 | Styling & animations |
+| [Vercel](https://vercel.com/) | Deployment & hosting |
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+---
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📁 Project Structure
 
-## Learn More
+```
+calculator-app/
+├── public/
+│   └── index.html
+├── src/
+│   ├── components/
+│   │   ├── Button.jsx       # Individual calculator button
+│   │   ├── ButtonPanel.jsx  # Grid of all buttons
+│   │   └── Display.jsx      # Result display screen
+│   ├── App.js               # Main app component
+│   ├── App.css              # Global styles
+│   └── index.js             # Entry point
+├── .gitignore
+├── package.json
+└── README.md
+```
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+---
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+## 🚀 Getting Started
 
-### Code Splitting
+### Prerequisites
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+Make sure you have the following installed:
+- [Node.js](https://nodejs.org/) (v14 or higher)
+- npm (comes with Node.js)
 
-### Analyzing the Bundle Size
+### Installation
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/Bushra3895/calculator-app.git
+   ```
 
-### Making a Progressive Web App
+2. **Navigate to the project folder**
+   ```bash
+   cd calculator-app
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+3. **Install dependencies**
+   ```bash
+   npm install
+   ```
 
-### Advanced Configuration
+4. **Start the development server**
+   ```bash
+   npm start
+   ```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+5. **Open in browser**
+   ```
+   http://localhost:3000
+   ```
 
-### Deployment
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+## 📦 Available Scripts
 
-### `npm run build` fails to minify
+| Command | Description |
+|---------|-------------|
+| `npm start` | Runs the app in development mode |
+| `npm run build` | Builds the app for production |
+| `npm test` | Launches the test runner |
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+---
+
+## 🌍 Deployment
+
+This app is deployed on **Vercel**.
+
+To deploy your own version:
+1. Push your code to GitHub
+2. Go to [vercel.com](https://vercel.com/) and import your repository
+3. Click **Deploy** — done! ✅
+
+---
+
+## 👩‍💻 Author
+
+**Bushra**
+- GitHub: [@Bushra3895](https://github.com/Bushra3895)
+
+---
+
+## 📄 License
+
+This project is open source and available under the [MIT License](LICENSE).
+
+---
+
+⭐ **If you liked this project, please give it a star!** ⭐
