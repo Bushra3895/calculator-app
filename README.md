@@ -1,6 +1,7 @@
 # 🧮 Calculator App
 
 A modern, responsive calculator built with **React.js** — featuring a clean UI with smooth interactions and full arithmetic support.
+> A sleek dark-themed calculator with colorful operator buttons and smooth user experience.
 
 [![Live Demo](https://img.shields.io/badge/🚀%20Live%20Demo-Visit%20App-6C63FF?style=for-the-badge)](https://calculator-app-ten.vercel.app/)
 [![React](https://img.shields.io/badge/React-18.x-61DAFB?style=for-the-badge&logo=react)](https://reactjs.org/)
@@ -11,15 +12,6 @@ A modern, responsive calculator built with **React.js** — featuring a clean UI
 ## 🌐 Live Demo
 
 👉 **[https://calculator-app-ten.vercel.app/](https://calculator-app-ten.vercel.app/)**
-
----
-
-## 📸 Preview
-
-![Calculator App Preview](https://calculator-app-ten.vercel.app/preview.png)
-
-> A sleek dark-themed calculator with colorful operator buttons and smooth user experience.
-
 ---
 
 ## ✨ Features
