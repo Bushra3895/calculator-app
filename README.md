@@ -57,7 +57,12 @@ calculator-app/
 ```
 
 ---
+## 📸 Project Screenshot
 
+<p align="center">
+  <img src="Calculator.PNG" alt="Calculator App" width="800">
+</p>
+---
 ## 🚀 Getting Started
 
 ### Prerequisites
